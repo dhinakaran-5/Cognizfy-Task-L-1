@@ -1,0 +1,146 @@
+body {
+  font-family: 'Roboto', sans-serif;
+  background-color: #f4f7f9;
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+
+.Safe-container{
+  max-width: 800px;
+  margin: auto;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+
+}
+
+.Main-container-2{
+  display: flex;
+  flex-direction: column;
+  justify-items: center;
+  align-items: center;
+  height: 100vh;
+
+}
+
+.form-s{
+ text-align: left;
+  display: block;
+  flex-direction: column;
+  justify-items: space-between;
+  margin: 20px;
+  margin-top: 80px;
+  width: 80%;
+  height: fit-content;
+  background-color: #ccc;
+  padding: 40px;
+  border-radius: 10px;
+  box-shadow: #587d96 1px 2px 3px 3px  ;
+
+  
+
+}
+.form-s label{
+  
+  
+  font-weight: bold;
+  padding-top: 10px;
+  margin-top: 20px;
+  
+}
+
+.form-group{
+   margin-top: 30px;
+}
+input ,textarea{
+  
+  width: 100%;
+  padding: 0.8rem;
+  
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  
+ 
+
+}
+.image-container{
+  height: 700px;
+  width:80%;
+  margin-top: 10px;
+  padding: 40px;
+  background-color: #ccc;
+  border-radius: 10px;
+  box-shadow: #503535 1px 2px 3px;
+
+}
+
+.img{
+  border-radius: 10px;
+
+}
+
+button{
+  background-color: blue;
+  color: white;
+  padding: 8px 10px ;
+  border: none;
+  border-radius: 4px;
+  text-align: center;
+  margin-top: 10px;
+  font-weight: bold;
+  
+
+}
+button:hover{
+  background-color:bisque;
+  color: #333;
+  transition: cubic-bezier(0.455, 0.03, 0.515, 0.955);
+}
+
+.linkedin{
+  border: 1px solid grey;
+  background-color: gray;
+  
+
+  width: 30px;
+  height: 30px;
+  text-align: center;
+  padding: 7px;
+  border-radius: 50%;
+  margin-right: 20px;
+ 
+  
+
+}
+
+
+.icons{
+  margin-bottom: 30px;
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  height: 70px;
+  align-items: center;
+
+
+
+}
+.contact{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.linkedin a:hover{
+  color:blue;
+  
+}
+.linkedin:hover{
+background-color: blanchedalmond;
+border: none;
+}
